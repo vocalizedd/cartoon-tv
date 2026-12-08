@@ -2,24 +2,25 @@
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png" tvg-name="Adult Swim (1080p) [Not 24/7;Geo-blocked]" group-title="Entertainment",Adult Swim (1080p) [Not 24/7;Geo-blocked]
 https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cvnniFH.png" tvg-name="Adult Swim Aqua Teen Hunger Force (1080p) [Geo-blocked]" group-title="Animation",Adult Swim Aqua Teen Hunger Force (1080p) [Geo-blocked]
 https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/QWzEK8i.png" tvg-name="Adult Swim Black Jesus (1080p) [Not 24/7;Geo-blocked]" group-title="Series",Adult Swim Black Jesus (1080p) [Not 24/7;Geo-blocked]
-https://adultswim-vodlive.cdn.turner.com/live/black-jesus/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/G9TyeCN.png" tvg-name="Adult Swim Channel 5 (1080p) [Geo-blocked]" group-title="Entertainment",Adult Swim Channel 5 (1080p) [Geo-blocked]
 https://adultswim-vodlive.cdn.turner.com/live/channel-5/stream.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/TSuWOBP.png" tvg-name="Adult Swim Dream Corp LLC (1080p) [Geo-blocked]" group-title="Comedy",Adult Swim Dream Corp LLC (1080p) [Geo-blocked]
-https://adultswim-vodlive.cdn.turner.com/live/DREAM-CORP-LLC/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/gu8luP0.png" tvg-name="Adult Swim Infomercials (1080p) [Geo-blocked]" group-title="Entertainment",Adult Swim Infomercials (1080p) [Geo-blocked]
 https://adultswim-vodlive.cdn.turner.com/live/infomercials/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bnZCZD2.png" tvg-name="Adult Swim Last Stream On The Left (1080p) [Geo-blocked]" group-title="Entertainment",Adult Swim Last Stream On The Left (1080p) [Geo-blocked]
 https://adultswim-vodlive.cdn.turner.com/live/lsotl/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CaKq6Mt.png" tvg-name="Adult Swim Metalocalypse (1080p) [Geo-blocked]" group-title="Entertainment",Adult Swim Metalocalypse (1080p) [Geo-blocked]
 https://adultswim-vodlive.cdn.turner.com/live/metalocalypse/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/X2qhBpO.png" tvg-name="Adult Swim Off The Air (1080p) [Geo-blocked]" group-title="Relax",Adult Swim Off The Air (1080p) [Geo-blocked]
 https://adultswim-vodlive.cdn.turner.com/live/off-the-air/stream.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/fRysIrL.png" tvg-name="Adult Swim Primal (1080p) [Not 24/7]" group-title="Animation",Adult Swim Primal (1080p) [Not 24/7]
-https://adultswim-vodlive.cdn.turner.com/live/primal/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/uPV5CT1.png" tvg-name="Adult Swim Rick and Morty (1080p) [Geo-blocked]" group-title="Animation",Adult Swim Rick and Morty (1080p) [Geo-blocked]
 https://adultswim-vodlive.cdn.turner.com/live/rick-and-morty/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/E6EJ14j.png" tvg-name="Adult Swim Robot Chicken (1080p) [Geo-blocked]" group-title="Animation",Adult Swim Robot Chicken (1080p) [Geo-blocked]
@@ -35,10 +36,3 @@ https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_51
 #EXTINF:-1 tvg-logo="https://i.imgur.com/uLoRE4F.png" tvg-name="Adult Swim Your Pretty Face Is Going To Hell (1080p) [Geo-blocked]" group-title="Series",Adult Swim Your Pretty Face Is Going To Hell (1080p) [Geo-blocked]
 https://adultswim-vodlive.cdn.turner.com/live/ypf/stream.m3u8
 
-
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/609ae66b359b270007869ff1/colorLogoPNG_1733160636316.png" tvg-name="Comedy Central South Park" group-title="Animation;Comedy",Comedy Central South Park
-https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/609ae66b359b270007869ff1/colorLogoPNG_1733160636316.png" tvg-name="Comedy Central South Park LatAm" group-title="Animation;Comedy",Comedy Central South Park LatAm
-https://jmp2.uk/plu-609ae5cd48d3200007b0a98e.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/62bdb1c5e25122000798ac79/colorLogoPNG.png" tvg-name="South Park" group-title="Animation;Comedy",South Park
-https://jmp2.uk/plu-62bdb1c5e25122000798ac79.m3u8
